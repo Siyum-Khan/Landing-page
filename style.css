@@ -1,0 +1,133 @@
+/* মেইন সেটআপ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.container {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+}
+
+.menu-icon { font-size: 24px; cursor: pointer; }
+
+/* Hero Section */
+.hero-bg {
+    background-color: #FEEAE9;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    padding: 60px;
+    margin-bottom: 50px;
+}
+
+.hero-content { flex: 1; }
+.hero-img { flex: 1; text-align: right; }
+.hero-img img { width: 80%; }
+
+.hero-content h1 { font-size: 45px; margin-bottom: 15px; }
+.price { color: #FF427B; font-size: 35px; margin-bottom: 20px; }
+
+.buy-now-btn {
+    background-color: #FF427B;
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Categories */
+.section-title { margin: 40px 0 25px; font-size: 28px; }
+.cat-grid {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 50px;
+}
+.cat-card {
+    flex: 1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 30px;
+    border-radius: 10px;
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+}
+.cat-card img { width: 60px; }
+.orange { background: #FFA500; }
+.pink { background: #FF427B; }
+.blue { background: #2D2DFF; }
+
+/* Products (Shoes & Backpack) */
+.product-grid {
+    display: flex;
+    gap: 25px;
+    margin-bottom: 50px;
+}
+.product-card {
+    flex: 1;
+    text-align: center;
+    padding: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    border-radius: 15px;
+}
+.product-card img { width: 100%; margin-bottom: 15px; }
+.product-card h3 { font-size: 18px; margin: 10px 0; }
+.product-card p { font-size: 14px; color: #777; margin-bottom: 10px; }
+.product-card h4 { font-size: 22px; margin-bottom: 15px; }
+
+.black-btn {
+    background: #000;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Newsletter */
+.newsletter-bg {
+    background-color: #FEEAE9;
+    padding: 80px;
+    text-align: center;
+    border-radius: 15px;
+    margin-bottom: 50px;
+}
+.subscribe-form {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+.subscribe-form input { padding: 15px; border: none; border-radius: 5px; width: 350px; }
+.send-btn { background: #FF427B; color: white; padding: 15px 40px; border: none; border-radius: 5px; cursor: pointer; }
+
+/* রেসপনসিভ (মোবাইল ও ট্যাবলেট) */
+@media (max-width: 992px) {
+    .hero-bg { flex-direction: column-reverse; text-align: center; }
+    .cat-grid, .product-grid { flex-wrap: wrap; }
+    .cat-card, .product-card { min-width: 45%; }
+}
+
+@media (max-width: 640px) {
+    .cat-grid, .product-grid { flex-direction: column; }
+    .subscribe-form { flex-direction: column; }
+    .subscribe-form input { width: 100%; }
+}
